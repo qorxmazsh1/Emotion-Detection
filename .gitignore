@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+best_emotion_model.pth
+fer2013_data/
+fer2013.zip
+kaggle.json
+ 
